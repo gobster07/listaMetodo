@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=exe5
+comment1.params=atgs
+comment1.target=void\ main(java.lang.String[])
+comment2.params=v1\ v2\ v3\ v4
+comment2.target=java.lang.String\ sort(int,\ int,\ int,\ int)
+numComments=3
