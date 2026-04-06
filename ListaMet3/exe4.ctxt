@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=exe4
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=hS\ hF\ dS\ dF
+comment2.target=double\ dayCheck(double,\ double,\ double,\ double)
+comment3.params=hS\ hF\ dS\ dF
+comment3.target=double\ totalT(double,\ double,\ double,\ double)
+numComments=4
